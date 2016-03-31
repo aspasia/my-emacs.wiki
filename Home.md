@@ -1,4 +1,4 @@
-Welcome to the my-emacs wiki!
+Welcome to the attempt of Aspa to learn emacs!
 
 
 ## Take-aways
