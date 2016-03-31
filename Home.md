@@ -7,3 +7,4 @@ Welcome to the attempt of Aspa to learn emacs!
 
 ## Useful links
 * [Emacs live bindings](https://github.com/overtone/emacs-live/blob/master/packs/dev/bindings-pack/config/default-bindings.el)
+* [Basic emacs key-bindings](http://www.braveclojure.com/basic-emacs/) Section: Movement
