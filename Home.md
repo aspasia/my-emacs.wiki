@@ -1,4 +1,4 @@
-Aspa's attempt to learn emacs!
+Welcome to the attempt of Aspa to learn emacs!
 
 
 ## Take-aways
@@ -10,3 +10,4 @@ Aspa's attempt to learn emacs!
 * [Basic emacs key-bindings](http://www.braveclojure.com/basic-emacs/) Section: Movement
 * [Paredit Key-bindings](http://pub.gajendra.net/src/paredit-refcard.pdf)
 * [Nice cider conf](http://writequit.org/org/settings.html)
+* [Use package](https://github.com/jwiegley/use-package/blob/master/use-package.el)
