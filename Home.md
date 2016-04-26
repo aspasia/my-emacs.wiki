@@ -9,3 +9,4 @@ Welcome to the attempt of Aspa to learn emacs!
 * [Emacs live bindings](https://github.com/overtone/emacs-live/blob/master/packs/dev/bindings-pack/config/default-bindings.el)
 * [Basic emacs key-bindings](http://www.braveclojure.com/basic-emacs/) Section: Movement
 * [Paredit Key-bindings](http://pub.gajendra.net/src/paredit-refcard.pdf)
+* [Nice cider conf](http://writequit.org/org/settings.html)
