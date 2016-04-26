@@ -1,4 +1,4 @@
-Welcome to the attempt of Aspa to learn emacs!
+Aspa's attempt to learn emacs!
 
 
 ## Take-aways
