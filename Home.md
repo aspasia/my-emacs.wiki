@@ -11,3 +11,4 @@ Welcome to the attempt of Aspa to learn emacs!
 * [Paredit Key-bindings](http://pub.gajendra.net/src/paredit-refcard.pdf)
 * [Nice cider conf](http://writequit.org/org/settings.html)
 * [Use package](https://github.com/jwiegley/use-package/blob/master/use-package.el)
+* [Some nice custom emacs conf](https://github.com/yveszoundi/emacs.d/blob/master/bootstrap/startup.org)
