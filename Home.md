@@ -4,6 +4,7 @@ Welcome to the attempt of Aspa to learn emacs!
 ## Take-aways
 
 * How to create a new file `C-x b __init__.py RET C-x C-w RET`. [source](http://stackoverflow.com/questions/2592095/how-do-i-create-an-empty-file-in-emacs)
+* [Clean cider](buffer http://stackoverflow.com/questions/3636364/can-i-clean-the-repl)
 
 ## Useful links
 * [Emacs live bindings](https://github.com/overtone/emacs-live/blob/master/packs/dev/bindings-pack/config/default-bindings.el)
