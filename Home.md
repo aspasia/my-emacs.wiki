@@ -14,4 +14,4 @@ Welcome to the attempt of Aspa to learn emacs!
 * [Nice cider conf](http://writequit.org/org/settings.html)
 * [Use package](https://github.com/jwiegley/use-package/blob/master/use-package.el)
 * [Some nice custom emacs conf](https://github.com/yveszoundi/emacs.d/blob/master/bootstrap/startup.org)
-* [Cheatsheet Bilus[(https://www.cheatography.com/bilus/cheat-sheets/emacs-cider/)
+* [Cheatsheet Bilus](https://www.cheatography.com/bilus/cheat-sheets/emacs-cider/)
