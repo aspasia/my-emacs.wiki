@@ -19,4 +19,4 @@ package-install use-package
 * [Use package](https://github.com/jwiegley/use-package/blob/master/use-package.el)
 * [Some nice custom emacs conf](https://github.com/yveszoundi/emacs.d/blob/master/bootstrap/startup.org)
 * [Cheatsheet Bilus](https://www.cheatography.com/bilus/cheat-sheets/emacs-cider/)
-* [Reload init.el after changing | http://stackoverflow.com/questions/2580650/how-can-i-reload-emacs-after-changing-it]
+* [Reload init.el after changing] | (http://stackoverflow.com/questions/2580650/how-can-i-reload-emacs-after-changing-it)
