@@ -1,5 +1,8 @@
 Welcome to the attempt of Aspa to learn emacs!
 
+## Use package
+
+package-install use-package
 
 ## Take-aways
 
