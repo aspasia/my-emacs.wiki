@@ -11,6 +11,9 @@ package-install use-package
 * C-h b -> Show all key bindings
 * Fancy narrow `C-x n n , C-x n w`
 
+## Cider
+* C-j [Multiline functions repl](https://stackoverflow.com/questions/24514244/how-to-write-multi-line-functions-in-cider-repl)
+
 ## Useful links
 * [Emacs live bindings](https://github.com/overtone/emacs-live/blob/master/packs/dev/bindings-pack/config/default-bindings.el)
 * [Basic emacs key-bindings](http://www.braveclojure.com/basic-emacs/) Section: Movement
